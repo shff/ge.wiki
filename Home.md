@@ -10,6 +10,6 @@
 | Audio       |    |   |   |   |   |   |
 | Mouse Pos   |    |   |   |   |   |   |
 | Mouse Click |    |   |   |   |   |   |
-| Touch       | -  |   | - |   |   | - |
+| Touch       | ➖ |   | ➖ |   |   | ➖ |
 | Keyboard    |    |   |   |   |   |   |
 | Joystick    |    |   |   |   |   |   |
