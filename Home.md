@@ -2,14 +2,14 @@
 
 |             | Cocoa | iOS | Win32 | X11 | Android | Emscripten | Wayland |
 | ----------- | ----- | --- | ----- | --- | ------- | ---------- | ------- |
-| Window      | ✅    | ✅  | ✅   | ✅  |         |            |         |
-| Timer       | ✅    | ✅  | ✅   | ✅  |         |            |         |
-| Renderer    | ✅    | ✅  | ✅   | ✅  |         |            |         |
-| Multipass   |       |     |       |     |         |            |         |
-| Rendering   |       |     |       |     |         |            |         |
-| Audio       |       |     |       |     |         |            |         |
-| Mouse Pos   | ✅    | ➖  | ✅    |     | ➖     |            |         |
-| Mouse Click |       | ➖  |       |     | ➖      |            |         |
-| Touch       | ➖    |     | ➖    | ➖  |         |            | ➖     |
-| Keyboard    |       | ➖  |       |     | ➖      |            |         |
-| Joystick    |       |     |       |     |         |            |         |
+| Window      | ✅    | ✅  | ✅   | ✅  | ⏱      | ⏱        | ⏱      |
+| Timer       | ✅    | ✅  | ✅   | ✅  | ⏱      | ⏱        | ⏱      |
+| Renderer    | ✅    | ✅  | ✅   | ✅  | ⏱      | ⏱        | ⏱      |
+| Multipass   | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
+| Rendering   | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
+| Audio       | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
+| Mouse Pos   | ✅    | ⛔️  | ✅   | ✅  | ⛔️      | ⏱        | ⏱      |
+| Mouse Click | ⏱    | ⛔️  | ⏱   | ⏱  | ⛔️      | ⏱        | ⏱      |
+| Touch       | ⛔️    | ⏱  | ⛔️   | ⛔️  | ⏱      | ⏱        | ⛔️      |
+| Keyboard    | ⏱    | ⛔️  | ⏱   | ⏱  | ⛔️      | ⏱        | ⏱      |
+| Joystick    | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
