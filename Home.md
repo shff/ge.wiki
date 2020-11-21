@@ -1,0 +1,62 @@
+## TODO
+
+- [X] Cocoa
+  - [X] Window
+  - [X] Metal
+    - [X] Instancing
+    - [ ] Multipass
+    - [ ] Renderer commands
+  - [X] Timer
+  - [ ] Audio
+  - [ ] Input
+    - [ ] Mouse
+    - [ ] Keyboard
+    - [ ] Joystick
+- [X] Win32
+  - [X] Window
+  - [X] Direct3D 11
+    - [X] Instancing
+    - [ ] Multipass
+    - [ ] Renderer commands
+  - [ ] Timer
+  - [ ] Audio
+  - [ ] Input
+    - [ ] Mouse
+    - [ ] Keyboard
+    - [ ] Joystick
+- [ ] iOS
+  - [ ] Window
+  - [ ] Metal
+    - [ ] Instancing
+    - [ ] Multipass
+    - [ ] Renderer commands
+  - [ ] Timer
+  - [ ] Audio
+  - [ ] Input
+    - [ ] Mouse
+    - [ ] Keyboard
+    - [ ] Joystick
+- [ ] Android
+  - [ ] Window
+  - [ ] OpenGL
+    - [ ] Basic Rendering
+    - [ ] Multipass
+    - [ ] Renderer commands
+  - [ ] Timer
+  - [ ] Audio
+  - [ ] Input
+    - [ ] Mouse
+    - [ ] Keyboard
+    - [ ] Joystick
+- [ ] X11
+  - [ ] Window
+  - [ ] OpenGL
+    - [ ] Basic Rendering
+    - [ ] Multipass
+    - [ ] Renderer commands
+  - [ ] Timer
+  - [ ] Audio
+  - [ ] Input
+    - [ ] Mouse
+    - [ ] Keyboard
+    - [ ] Joystick
