@@ -15,3 +15,6 @@
 | Keyboard    | ⏱    | ⛔️  | ⏱   | ⏱  | ⛔️      | ⏱        | ⏱      |
 | Joystick    | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
 | Test App    | ✅    | ✅  | ⏱   | ✅  | ⏱      | ⏱        | ⏱      |
+
+References:
+ - https://github.com/emscripten-core/emscripten/blob/master/tests/html5_webgl.c
