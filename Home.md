@@ -1,21 +1,21 @@
 ## TODO
 
-|             | Cocoa | iOS | Win32 | X11 | Emscripten | Android | Wayland |
-| ----------- | ----- | --- | ----- | --- | ---------- | ------- | ------- |
-| Build + CI  | ✅    | ✅  | ✅   | ✅  | ✅         | ✅      | ⏱     |
-| Window      | ✅    | ✅  | ✅   | ✅  | ✅         | ⏱      | ⏱     |
-| Timer       | ✅    | ✅  | ✅   | ✅  | ✅         | ⏱      | ⏱     |
-| 3D Renderer | ✅    | ✅  | ✅   | ✅  | ✅         | ⏱      | ⏱     |
-| Multipass   | ⏱    | ⏱  | ⏱   | ⏱  | ⏱         | ⏱      | ⏱     |
-| Rendering   | ⏱    | ⏱  | ⏱   | ⏱  | ⏱         | ⏱      | ⏱     |
-| Audio       | ⏱    | ⏱  | ⏱   | ⏱  | ⏱         | ⏱      | ⏱     |
-| Mouse Pos   | ✅    | ⛔️  | ✅   | ✅  | ✅         | ⛔️      | ⏱     |
-| Mouse Click | ✅    | ⛔️  | ✅   | ✅  | ✅         | ⛔️      | ⏱     |
-| Mouse Wheel | ⏱    | ⛔️  | ⏱   | ⏱  | ⏱         | ⛔️      | ⏱     |
-| Touch       | ⛔️    | ⏱  | ⛔️   | ⛔️  | ⏱         | ⏱      | ⛔️     |
-| Keyboard    | ⏱    | ⛔️  | ⏱   | ⏱  | ⏱         | ⛔️      | ⏱     |
-| Joystick    | ⏱    | ⏱  | ⏱   | ⏱  | ⏱         | ⏱      | ⏱     |
-| Test App    | ✅    | ✅  | ⏱   | ✅  | ✅         | ⏱      | ⏱     |
+|             | Mac | iOS | Win | X11 | JS  | Android | Wayland |
+| ----------- | --- | --- | --- | --- | --- | ------- | ------- |
+| Build + CI  | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      | ⏱     |
+| Window      | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      | ⏱     |
+| Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      | ⏱     |
+| 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      | ⏱     |
+| Multipass   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | ⏱     |
+| Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | ⏱     |
+| Audio       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | ⏱     |
+| Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      | ⏱     |
+| Mouse Click | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      | ⏱     |
+| Mouse Wheel | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | ⏱     |
+| Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      | ⛔️     |
+| Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | ⏱     |
+| Joystick    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | ⏱     |
+| Test App    | ✅  | ✅  | ⏱ | ✅  | ✅  | ⏱      | ⏱     |
 
 References:
  - https://github.com/emscripten-core/emscripten/blob/master/tests/html5_webgl.c
