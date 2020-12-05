@@ -15,8 +15,8 @@
 | Touch       | ⛔️    | ⏱  | ⛔️   | ⛔️  | ⏱      | ⏱        | ⛔️      |
 | Keyboard    | ⏱    | ⛔️  | ⏱   | ⏱  | ⛔️      | ⏱        | ⏱      |
 | Joystick    | ⏱    | ⏱  | ⏱   | ⏱  | ⏱      | ⏱        | ⏱      |
-| Test App    | ✅    | ✅  | ⏱   | ✅  | ⏱      | ⏱        | ⏱      |
+| Test App    | ✅    | ✅  | ⏱   | ✅  | ⏱      | ✅        | ⏱      |
 
 References:
  - https://github.com/emscripten-core/emscripten/blob/master/tests/html5_webgl.c
- - https://github.com/Tandaradei/webgpu-wasm/blob/db11728acb846e871e4bbe424f4c3de5c84e6fe0/external/emscripten/tests/minimal_webgl/main.cpp
+ - https://github.com/Tandaradei/webgpu-wasm/blob/db11728acb846e871e4bbe424f4c3de5c84e6fe0/external/emscripten/tests/minimal_webgl/webgl.c
