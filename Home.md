@@ -16,6 +16,7 @@
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
+| Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Test App    | ✅  | ✅  | ⏱ | ✅  | ✅  | ⏱      |
 
 ### References:
