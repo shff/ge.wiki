@@ -34,13 +34,15 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 ### Interfaces
 
-Events:
-
- - `Click`: A click or a touch tap containing position and button used.
- - `Drag`: A delta value showing how much the mouse/finger moved in the frame.
-
-Mouse options:
-
- - **Click only**: only allow clicks for the mouse, and "taps" for touch devices.
- - **Click+Drag**: allows normal clicking and tapping, but the user can also hold and drag. Cursor will be hidden and locked during the drag.
- - **Drag only**: Cursor will be always hidden and and locked. Moving will generate a drag event. Tap/click will generate a click event in the center of the screen for mouse.
+ - Game state injected in update
+   - `Time`: Current time in miliseconds
+   - `Mouse State`: Mouse postion and button
+   - `Pressed Keys`: Keys which are currently pressed
+   - `Events`:
+     - `Click`: A click or a touch tap containing position and button used.
+     - `Drag`: A delta value showing how much the mouse/finger moved in the frame.
+     - `KeyDown/KeyUp`: Changes in key state in the latest frame
+ - Mouse options:
+   - `Click only`: only allow clicks for the mouse, and "taps" for touch devices.
+   - `Click and Drag`: allows normal clicking and tapping, but the user can also hold and drag. Cursor will be hidden and locked during the drag.
+   - `Drag only`: Cursor will be always hidden and and locked. Moving will generate a drag event. Tap/click will generate a click event in the center of the screen for mouse.
