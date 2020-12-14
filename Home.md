@@ -36,10 +36,14 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 #### Mouse modes
 
- - `none` hides the cursor.
- - `click` is for cursor-based games. The engine has built-in raycast-based click detection. Game entities must use the `clickable` component to receive clicks. This component also requires a `collision` component. It can be used for both clicking and as a target for shooting.
- - `move` hides and locks the cursor and uses the delta to move the active camera, if the camera is in `player` mode.
- - `both` allows clicking but also allows the user to drag the camera.
+The engine has a built-in camera and raycast-based click detection, so the mouse events are not directly exposed. Clicks are dispatched directly to the entity that was clicked and has the `clickable` component, or to the entity with the `player` component, depending on the mode.
+
+| mode   | cursor  | behavior       | click?    | drag?  |
+| ------ | ------- | -------------- | --------- | ------ |
+| none   | hidden  | locked         | player    | none   |
+| click  | visible | free           | clickable | none   |
+| move   | visible | locked         | player    | camera |
+| both   | hidden  | lock when drag | clickable | camera |
 
 #### Camera modes
 
