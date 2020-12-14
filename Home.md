@@ -34,12 +34,15 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 ### Ideas
 
- - There are four mouse behaviors:
+#### Mouse modes
+
    - `none` hides the cursor.
    - `click` is for cursor-based games. The engine has built-in raycast-based click detection. Game entities must use the `clickable` component to receive clicks. This component also requires a `collision` component. It can be used for both clicking and as a target for shooting.
    - `move` hides and locks the cursor and uses the delta to move the active camera, if the camera is in `player` mode.
    - `both` allows clicking but also allows the user to drag the camera.
- - There are three camera modes:
+
+#### Camera modes
+
    - `player`, `director` and `follow`.
    - In `player`, the player must control the camera with mouse or keys.
    - In `director` the game code must control it by itself.
