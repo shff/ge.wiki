@@ -32,17 +32,15 @@ An opinionated, thin, abstraction layer over Operating System APIs required for 
 
 The major difference is it uses Inversion of Control. Rather than exposing an API that is consumed by your application, it expects your application to expose an API to be consumed by it. This hopefully leads to less coupling, less code and apps that are easier to test.
 
-### Interfaces
+### Ideas
 
- - Game state injected in update
-   - `Time`: Current time in miliseconds
-   - `Mouse State`: Mouse postion and button
-   - `Pressed Keys`: Keys which are currently pressed
-   - `Events`:
-     - `Click`: A click or a touch tap containing position and button used.
-     - `Drag`: A delta value showing how much the mouse/finger moved in the frame.
-     - `KeyDown/KeyUp`: Changes in key state in the latest frame
- - Mouse options:
-   - `Click only`: only allow clicks for the mouse, and "taps" for touch devices.
-   - `Click and Drag`: allows normal clicking and tapping, but the user can also hold and drag. Cursor will be hidden and locked during the drag.
-   - `Drag only`: Cursor will be always hidden and and locked. Moving will generate a drag event. Tap/click will generate a click event in the center of the screen for mouse.
+ - There are four mouse behaviors:
+   - `none` hides the cursor.
+   - `click` is for cursor-based games. The engine has built-in raycast-based click detection. Game entities must use the `clickable` component to receive clicks. This component also requires a `collision` component. It can be used for both clicking and as a target for shooting.
+   - `move` hides and locks the cursor and uses the delta to move the active camera, if the camera is in `player` mode.
+   - `both` allows clicking but also allows the user to drag the camera.
+ - There are three camera modes:
+   - `player`, `director` and `follow`.
+   - In `player`, the player must control the camera with mouse or keys.
+   - In `director` the game code must control it by itself.
+   - In `follow` it can be set to follow an entity.
