@@ -45,6 +45,5 @@ The engine handles camera and raycast-based click detection by itself, so the mo
 
 #### Camera modes
 
- - `player` - the player must control the camera with mouse or keys.
- - `director` - the game code must control it by itself.
- - `follow` - it can be set to follow an entity.
+ - `player` - the player must control the camera with mouse or keys. Useful for first-person games and 3D adventures games.
+ - `follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects.
