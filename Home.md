@@ -36,14 +36,12 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 #### Mouse modes
 
-The engine has a built-in camera and raycast-based click detection, so the mouse events are not directly exposed. Clicks are dispatched directly to the entity that was clicked and has the `clickable` component, or to the entity with the `player` component, depending on the mode.
+The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which object was clicked, or none if it didn't detect anything. The two last options will make the camera move.
 
-| mode   | cursor  | behavior       | click?    | drag?  |
-| ------ | ------- | -------------- | --------- | ------ |
-| none   | hidden  | locked         | player    | none   |
-| click  | visible | free           | clickable | none   |
-| move   | visible | locked         | player    | camera |
-| both   | hidden  | lock when drag | clickable | camera |
+ - `none` - cursor is hidden and locked. Click events will be empty.
+ - `click` - cursor is visible and free. Click events contain the clicked object.
+ - `move` - cursor is visible and locked. Click events will be empty. Dragging will cause the camera to move.
+ - `both` - cursor is visible and free, except when dragging. Click events contain the clicked object. Dragging will cause the camera to move.
 
 #### Camera modes
 
