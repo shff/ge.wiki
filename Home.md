@@ -8,14 +8,16 @@
 | 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Multipass   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio       | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Mouse Click | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Mouse Click | ⏱  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Mouse Wheel | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
+| Audio Basic | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Test App    | ✅  | ✅  | ⏱ | ✅  | ✅  | ⏱      |
 
