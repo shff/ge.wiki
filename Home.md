@@ -10,6 +10,7 @@
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Mouse Click | ⏱  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Mouse Drag  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Mouse Wheel | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
