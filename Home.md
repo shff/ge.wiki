@@ -16,6 +16,7 @@
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
+| Touch Drag  | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
 | Audio Basic | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
