@@ -6,7 +6,7 @@
 | Window      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Multipass   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| G-Buffer    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Mouse Click | ⏱  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
