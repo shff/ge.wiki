@@ -50,9 +50,3 @@ The engine handles camera and raycast-based click detection by itself, so the mo
 
  - `player` - the player must control the camera with mouse or keys. Useful for first-person games and 3D adventures games.
  - `follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects.
-
-## Draft: README
-
-### FAQ
-
-#### What's the difference between GE and SDL, GFLW, SFML, Raylib and Sokol?
