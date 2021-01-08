@@ -6,7 +6,7 @@
 | Window      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| G-Buffer    | 👨🏻‍💻  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | ⏱  | ⏱  | ⏱      |
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Mouse Click | ⏱  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
@@ -17,7 +17,7 @@
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
 | Touch Drag  | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
-| Audio Basic | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Basic | ✅  | ✅  | ✅ | ⏱  | ⏱  | ⏱      |
 | Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
