@@ -9,14 +9,11 @@
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | ⏱      |
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Mouse Click | ⏱  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Mouse Drag  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Mouse Wheel | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Click/Touch | ⏱  | ⏱  | ✅ | ✅  | ✅  | ⏱      |
+| Drag        | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
-| Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
-| Touch Drag  | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
 | Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
 | Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
