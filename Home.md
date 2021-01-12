@@ -17,7 +17,7 @@
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Touch       | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
 | Touch Drag  | ⛔️  | ⏱  | ⛔️ | ⛔️  | ⏱  | ⏱      |
-| Audio Basic | ✅  | ✅  | ✅ | ⏱  | ⏱  | ⏱      |
+| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
 | Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
