@@ -10,8 +10,8 @@
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | 👨🏻‍💻      |
 | Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
-| Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ✅      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
