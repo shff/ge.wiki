@@ -8,7 +8,7 @@
 | Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | 👨🏻‍💻      |
-| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
+| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ✅      |
