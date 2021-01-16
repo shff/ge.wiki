@@ -9,8 +9,8 @@
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | ⏱      |
 | Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Click/Touch | ✅  | ⏱  | ✅ | ✅  | ✅  | ⏱      |
-| Drag        | ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
