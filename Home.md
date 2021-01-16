@@ -3,22 +3,22 @@
 |             | Mac | iOS | Win | X11 | JS  | Android |
 | ----------- | --- | --- | --- | --- | --- | ------- |
 | Build + CI  | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| App Build   | ✅  | ✅  | ⏱ | ✅  | ✅  | ⏱      |
 | Window      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Renderer | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | ⏱      |
-| Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
 | Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
-| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ⏱      |
+| Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Test App    | ✅  | ✅  | ⏱ | ✅  | ✅  | ⏱      |
+| Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ### References:
 
