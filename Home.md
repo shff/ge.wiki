@@ -11,7 +11,7 @@
 | Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag        | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ✅      |
+| Drag        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
