@@ -12,7 +12,8 @@
 | Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Mouse Lock  | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Drag Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Full Lock   | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
