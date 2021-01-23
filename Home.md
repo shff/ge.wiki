@@ -13,7 +13,7 @@
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Full Lock   | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Full Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
