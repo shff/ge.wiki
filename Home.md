@@ -45,12 +45,27 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which object was clicked, or none if it didn't detect anything. The two last options will make the camera move. Clickable objects must contain the `clickable` component and a `collision` mesh.
 
- - `0. normal` - cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects.
- - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a global `clicking` event.
- - `2. drag` - cursor acts as in mode `0`, but when dragging the camera will move like in mode `1`.
+ - `0. normal` - cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects. This is useful for mouse/touch centric games.
+ - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the player controller. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
+ - `2. drag` - cursor acts as in `normal` mode, but when dragging the camera will move like in `none` mode. This is useful for Adventure games.
 
 #### Camera modes
 
- - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games and 3D adventures games.
- - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects.
+Camera movement is fully handled by the engine.
 
+ - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
+ - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects. It is possible to override the function used to calculate camera position.
+
+#### Storage
+
+Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
+
+When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
+
+### Decisions to be made
+
+#### Input
+
+ - Should the keyboard accept only a certain set of keys (WASD etc), or should it be configurable?
+ - Should the joystick also only have preset functionality?
+ - In mouse mode, should clicking on terrain trigger Pathfinding?
