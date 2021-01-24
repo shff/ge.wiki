@@ -33,15 +33,13 @@
  - https://github.com/jkuhlmann/gainput
  - [X11 Hide Cursor](https://stackoverflow.com/a/664528)
 
-## Brainstorming:
+## 🧠 Brainstorming:
 
 An opinionated, thin, abstraction layer over Operating System APIs required for games and other interactive applications.
 
 The major difference is it uses Inversion of Control. Rather than exposing an API that is consumed by your application, it expects your application to expose an API to be consumed by it. This hopefully leads to less coupling, less code and apps that are easier to test.
 
-## Ideas
-
-### Scenes and Entities
+### 🏞 Scenes and Entities
 
 A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
 
@@ -52,7 +50,7 @@ A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An 
  - `Player`: This entity is controlled by the player.
  - `Terrain`: A terrain.
 
-### Mouse modes
+### 🖱 Mouse modes
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Collision` component. The two last options will also make the camera move.
 
@@ -60,14 +58,14 @@ The engine handles camera and raycast-based click detection by itself, so the mo
  - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the player controller. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
  - `2. drag` - cursor acts as in `normal` mode, but when dragging the camera will move like in `none` mode. This is useful for Adventure games.
 
-### Camera modes
+### 🎥 Camera modes
 
 Camera movement is fully handled by the engine.
 
  - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
  - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects. It is possible to override the function used to calculate camera position.
 
-### Storage
+### 💿 Storage
 
 Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
 
