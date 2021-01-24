@@ -10,11 +10,11 @@
 | 3D Context  | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | 👨🏻‍💻      |
 | Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
-| Mouse Pos   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Full Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Mouse Pos   | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
 | Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
