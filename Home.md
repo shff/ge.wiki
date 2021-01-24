@@ -1,26 +1,27 @@
 ## TODO
 
-|             | Mac | iOS | Win | X11 | JS  | Android |
-| ----------- | --- | --- | --- | --- | --- | ------- |
-| Build + CI  | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| App Build   | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
-| Window      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-|Prevent Sleep| ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
-| Timer       | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| 3D Context  | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| G-Buffer    | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | 👨🏻‍💻      |
-| Audio Basic | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
-| Click/Touch | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Full Lock   | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Mouse Pos   | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Keyboard    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Joystick    | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
-| Storage     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio Play  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio CB    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Rendering   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+|               | Mac | iOS | Win | X11 | JS  | Android |
+| ------------- | --- | --- | --- | --- | --- | ------- |
+| Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Prevent Sleep | ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
+| Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | ⏱  | 👨🏻‍💻      |
+| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
+| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Drag          | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Drag Lock     | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Full Lock     | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
+| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio CB      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
