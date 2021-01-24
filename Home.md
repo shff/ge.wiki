@@ -30,6 +30,7 @@
  - [Android Gestures](https://github.com/terryky/android_gles_app/blob/cb44e86e86c8a92fe1cbc3a50cc4a34d3b3553cb/gl2teapot_touch/app/src/main/cpp/main.cpp)
  - [Win32 Fullscreen](https://devblogs.microsoft.com/oldnewthing/20100412-00/?p=14353)
  - https://github.com/jkuhlmann/gainput
+ - [X11 Hide Cursor](https://stackoverflow.com/a/664528)
 
 ### Brainstorming:
 
