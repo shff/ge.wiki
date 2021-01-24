@@ -75,6 +75,8 @@ Camera movement is fully handled by the engine.
 
 It is possible to override the function used to calculate camera position in both modes.
 
+[Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
+
 ### 💿 Storage
 
 Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
