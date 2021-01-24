@@ -13,8 +13,8 @@
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag          | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag Lock     | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Full Lock     | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ⏱  | ⛔️      |
+| Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ⏱  | ⛔️      |
 | Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
