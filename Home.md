@@ -49,32 +49,34 @@ A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An 
  - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
  - `Player`: This entity is controlled by the player.
  - `Terrain`: A terrain.
+ - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
 
 ### 🖱 Mouse modes
 
-The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Collision` component. The two last options will also make the camera move.
+The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
  - `0. normal` - cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects. This is useful for mouse/touch centric games.
- - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the player controller. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
+ - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the `Player`. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
  - `2. drag` - cursor acts as in `normal` mode, but when dragging the camera will move like in `none` mode. This is useful for Adventure games.
+
+### ⌨️ Keyboard modes
+
+Those modes affect both keyboard and Joystick:
+
+ - `0. none` - Keyboard and Joystick control is disabled.
+ - `1. wasd` - It is possible to use WASD or the joystick to control the `Entity` marked as `Player.
 
 ### 🎥 Camera modes
 
 Camera movement is fully handled by the engine.
 
  - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
- - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors, objects or invisible objects. It is possible to override the function used to calculate camera position.
+ - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors or objects. It is possible to set the camera to follow multiple objects.
+
+It is possible to override the function used to calculate camera position in both modes.
 
 ### 💿 Storage
 
 Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
 
 When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
-
-## Decisions to be made
-
-### Input
-
- - Should the keyboard accept only a certain set of keys (WASD etc), or should it be configurable?
- - Should the joystick also only have preset functionality?
- - In mouse mode, should clicking on terrain trigger Pathfinding?
