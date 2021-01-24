@@ -41,9 +41,20 @@ The major difference is it uses Inversion of Control. Rather than exposing an AP
 
 ### Ideas
 
+#### Scenes and Entities
+
+A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
+
+ - `Mesh`: The entity contains a 3D mesh, textures and shaders.
+ - `Sprite`: The entity has a texture set.
+ - `Collider`: The entity can collide with others. (Can this be automatic?)
+ - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
+ - `Player`: This entity is controlled by the player.
+ - `Terrain`: A terrain.
+
 #### Mouse modes
 
-The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which object was clicked, or none if it didn't detect anything. The two last options will make the camera move. Clickable objects must contain the `clickable` component and a `collision` mesh.
+The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Collision` component. The two last options will also make the camera move.
 
  - `0. normal` - cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects. This is useful for mouse/touch centric games.
  - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the player controller. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
