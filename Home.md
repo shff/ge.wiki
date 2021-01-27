@@ -10,7 +10,7 @@
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
-| Audio Buffer  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Buffer  | ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag          | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
@@ -24,7 +24,6 @@
 | Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio CB      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Cross-cutting |     |     |     |     |     |         |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
