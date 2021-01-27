@@ -13,18 +13,20 @@
 | Audio Callback| ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      | Q: Should we always hide the cursor and render ourselves? |
+| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      | Always hide the cursor? |
 | Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
 | Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
-| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed for hover, and for rendering the cursor ourselves |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Should only do things you can already do with the mouse/touch |
-| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      | Should only do things you can already do with the mouse/touch |
-| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Low-level.  |
+| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed when render cursor in renderer |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Only for augmenting mouse/touch |
+| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      | Only for augmenting mouse/touch |
+| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Accessible by Resource creation only |
 | Mid-level API |     |     |     |     |     |         |             |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |             |
 | Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
-| Resources     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Each OS harness should create objects by itself. Eg: textures, shaders. |
-| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
+| Model Loading | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
+| Textures      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
+| Shaders       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
+| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
 | Cross-cutting |     |     |     |     |     |         |             |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | All return values must be handled. |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Per-system logging. Do some research. |
