@@ -1,34 +1,35 @@
 ## TODO
 
-|               | Mac | iOS | Win | X11 | JS  | Android |
-| ------------- | --- | --- | --- | --- | --- | ------- |
-| Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
-| Low-Level API |     |     |     |     |     |         |
-| Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Prevent Sleep | ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
-| Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
-| Audio Buffer  | ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag          | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
-| Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
-| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
-| Mid-level API |     |     |     |     |     |         |
-| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
-| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Cross-cutting |     |     |     |     |     |         |
-| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+|               | Mac | iOS | Win | X11 | JS  | Android | Description |
+| ------------- | --- | --- | --- | --- | --- | ------- | ----------- |
+| Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |             |
+| Low-Level API |     |     |     |     |     |         |             |
+| Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| Prevent Sleep | ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |             |
+| Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |             |
+| Audio Callback| ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
+| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
+| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      | Q: Should we always hide the cursor and render ourselves? |
+| Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
+| Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
+| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed for hover, and for rendering the cursor ourselves |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Should only do things you can already do with the mouse/touch |
+| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      | Should only do things you can already do with the mouse/touch |
+| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Low-level.  |
+| Mid-level API |     |     |     |     |     |         |             |
+| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |             |
+| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
+| Resources     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Each OS harness should create objects by itself. Eg: textures, shaders. |
+| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
+| Cross-cutting |     |     |     |     |     |         |             |
+| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | All return values must be handled. |
+| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Per-system logging. Do some research. |
+| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Just pass it to the generic layer |
+| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Try to use built-in profiling. Eg: Metal |
 
 ## References:
 
