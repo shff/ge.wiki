@@ -4,12 +4,13 @@
 | ------------- | --- | --- | --- | --- | --- | ------- |
 | Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Low-Level API |     |     |     |     |     |         |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Prevent Sleep | ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
+| Audio Buffer  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Drag          | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
@@ -18,10 +19,17 @@
 | Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      |
+| Mid-level API |     |     |     |     |     |         |
+| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
+| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio CB      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Cross-cutting |     |     |     |     |     |         |
+| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
