@@ -50,32 +50,22 @@ An opinionated and simple game library/engine.
 
 The major difference between this library and current ones is it uses Inversion of Control. Rather than exposing an API that is consumed by your application, it expects your application to expose an API to be consumed by it. This hopefully leads to less coupling, less code and apps that are easier to test.
 
-### 🏞 Scenes and Entities
-
-A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
-
- - `Mesh`: The entity contains a 3D mesh, textures and shaders.
- - `Sprite`: The entity has a texture set.
- - `Collider`: The entity can collide with others. (Can this be automatic?)
- - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
- - `Player`: This entity is controlled by the player.
- - `Terrain`: A terrain.
- - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
-
-### 🖱 Mouse modes
+### 🕹🖱⌨️ Control Modes
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
- - `0. normal` - cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects. This is useful for mouse/touch centric games.
- - `1. none` - cursor is invisible and locked. Dragging will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event on the `Player`. If camera is in `follow` mode, then only `clicking` will have an effect. This is useful for first-person games.
- - `2. drag` - cursor acts as in `normal` mode, but when dragging the camera will move like in `none` mode. This is useful for Adventure games.
-
-### ⌨️ Keyboard modes
-
-Those modes affect both keyboard and Joystick:
-
- - `0. none` - Keyboard and Joystick control is disabled.
- - `1. wasd` - It is possible to use WASD or the joystick to control the `Entity` marked as `Player.
+ - `0. normal`
+   - 🖱 Cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects.
+   - 🕹 Joystick/keyboard will cycle trough the target objects.
+   - 👾 This is useful for mouse/touch centric games.
+ - `1. none`
+   - 🖱 Cursor is invisible. Moving will cause the camera to move. Clicking or tapping on the screen will produce a `clicking` event.
+   - 🕹 Joystick/keyboard controls the camera (third person) or the player (first person).
+   - 👾 This is useful for first-person games.
+ - `2. drag`
+   - 🖱 Cursor acts as in `normal` mode, but when dragging it will disappear and camera/player will move like in `none` mode.
+   - 🕹 ???
+   - 👾 This is useful for Adventure games.
 
 ### 🎥 Camera modes
 
@@ -87,6 +77,19 @@ Camera movement is fully handled by the engine.
 It is possible to override the function used to calculate camera position in both modes.
 
 [Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
+
+
+### 🏞 Scenes and Entities
+
+A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
+
+ - `Mesh`: The entity contains a 3D mesh, textures and shaders.
+ - `Sprite`: The entity has a texture set.
+ - `Collider`: The entity can collide with others. (Can this be automatic?)
+ - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
+ - `Player`: This entity is controlled by the player.
+ - `Terrain`: A terrain.
+ - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
 
 ### 💿 Storage
 
