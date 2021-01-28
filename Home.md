@@ -13,7 +13,7 @@
 | Audio Callback| ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Cursor Hide   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      | Always hide the cursor? |
+| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      | Always hide the cursor? |
 | Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
 | Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
 | Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed when render cursor in renderer |
