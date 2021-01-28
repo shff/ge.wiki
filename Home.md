@@ -6,7 +6,7 @@
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |             |
 | Low-Level API |     |     |     |     |     |         |             |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Prevent Sleep | ✅  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |             |
+| Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |             |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |             |
