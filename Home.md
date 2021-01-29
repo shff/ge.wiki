@@ -10,7 +10,7 @@
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |             |
-| Audio Callback| ✅  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
+| Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |             |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      | Always hide the cursor? |
