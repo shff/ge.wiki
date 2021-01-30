@@ -18,10 +18,9 @@
 | Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
-| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Vertex Buffer | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
