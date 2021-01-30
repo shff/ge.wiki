@@ -1,37 +1,34 @@
 ## TODO
 
-|               | Mac | iOS | Win | X11 | JS  | Android | Description |
-| ------------- | --- | --- | --- | --- | --- | ------- | ----------- |
-| Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |             |
-| Low-Level API |     |     |     |     |     |         |             |
-| Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |             |
-| Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |             |
-| Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |             |
-| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |             |
-| Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
-| Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
-| Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |             |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |             |
-| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
-| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed when render cursor in renderer |
-| Mid-level API |     |     |     |     |     |         |             |
-| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |             |
-| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
-| Model Loading | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
-| Textures      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
-| Shaders       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
-| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
-| Cross-cutting |     |     |     |     |     |         |             |
-| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | All return values must be handled. |
-| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Per-system logging. Do some research. |
-| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Just pass it to the generic layer |
-| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Try to use built-in profiling. Eg: Metal |
+|               | Mac | iOS | Win | X11 | JS  | Android |
+| ------------- | --- | --- | --- | --- | --- | ------- |
+| Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
+| Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
+| Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
+| Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
+| Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
+| Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Model Loading | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Textures      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Shaders       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
@@ -96,6 +93,8 @@ A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An 
 Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
 
 When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
+
+Since storage is handled on per-platform basis, the per-platform Rendering and Audio subsystemm communicates directly with the per-platform Storage subsystem. The reason for that is that we don't want to make client code deal with this. If any manipulation, conversion or decompression is required, the subsystem will call non-platform specific code.
 
 ## The Six Levels of Game Libraries/Engines
 
