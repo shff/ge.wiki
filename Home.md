@@ -18,13 +18,13 @@
 | Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
 | Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Vertex Buffer | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Mesh Loader   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
