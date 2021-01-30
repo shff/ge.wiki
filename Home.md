@@ -13,20 +13,20 @@
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |             |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |             |
-| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      | Always hide the cursor? |
+| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |             |
 | Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
 | Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |             |
+| Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |             |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |             |
+| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
 | Mouse Pos     | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Needed when render cursor in renderer |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      | Only for augmenting mouse/touch |
-| Joystick      | ⏱  | ⛔️  | ⏱ | ⏱  | ⛔️  | ⛔️      | Only for augmenting mouse/touch |
-| Storage       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Accessible by Resource creation only |
 | Mid-level API |     |     |     |     |     |         |             |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |             |
 | Rendering     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |             |
-| Model Loading | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
-| Textures      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
-| Shaders       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
-| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage |
+| Model Loading | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
+| Textures      | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
+| Shaders       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
+| Audio Play    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Talk directly with Storage? |
 | Cross-cutting |     |     |     |     |     |         |             |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | All return values must be handled. |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      | Per-system logging. Do some research. |
