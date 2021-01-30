@@ -5,7 +5,7 @@
 | Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Fullscreen    | ✅  | ⛔️  | ⏱ | ✅  | ⛔️  | ⛔️      |
+| Fullscreen    | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
