@@ -16,6 +16,7 @@
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Drag Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
 | Full Lock     | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
+| Hide on Drag  | ✅  | ⛔️  | ✅ | ⏱  | ✅  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
