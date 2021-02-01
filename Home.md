@@ -43,7 +43,7 @@
 
 ## 🧠 Brainstorming:
 
-An opinionated minimalist game library/engine.
+This is an opinionated, minimalist library that provides windowing, 3D graphics, controls, audio and storage support to games and interactive applications.
 
 The major difference between this library and current ones is it uses Inversion of Control. Rather than exposing an API that is consumed by your application, it expects your application to expose an API to be consumed by it. This hopefully leads to less coupling, less code and apps that are easier to test.
 
