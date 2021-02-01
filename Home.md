@@ -43,9 +43,7 @@
 
 ## 🧠 Brainstorming:
 
-This is an opinionated, minimalist library that provides windowing, 3D graphics, controls, audio and storage support to games and interactive applications.
-
-The major difference between this library and current ones is it uses Inversion of Control. Rather than exposing an API that is consumed by your application, it expects your application to expose an API to be consumed by it. This hopefully leads to less coupling, less code and apps that are easier to test.
+This is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications, with 2D/3D camera support and decoupled rendering. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
 
 ### 🕹🖱⌨️ Control Modes
 
