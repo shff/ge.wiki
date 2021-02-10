@@ -20,17 +20,17 @@
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
+| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | High Level    |     |     |     |     |     |         |
 | Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mesh Loader   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
