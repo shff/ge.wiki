@@ -10,8 +10,8 @@
 | Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ⏱  | ✅      |
-| Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
