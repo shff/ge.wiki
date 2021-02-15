@@ -36,7 +36,6 @@
 
 ### Emscripten
 
- - [WebGL](https://github.com/emscripten-core/emscripten/blob/master/tests/html5_webgl.c)
  - [Minimal WebGL](https://github.com/Tandaradei/webgpu-wasm/blob/master/external/emscripten/tests/minimal_webgl/webgl.c)
  - [Deferred Rendering](https://github.com/tsherif/webgl2examples/blob/master/deferred.html)
 
