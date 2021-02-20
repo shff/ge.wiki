@@ -34,29 +34,17 @@
 
 ## References:
 
-### Emscripten
-
- - [Minimal WebGL](https://github.com/Tandaradei/webgpu-wasm/blob/master/external/emscripten/tests/minimal_webgl/webgl.c)
- - [Deferred Rendering](https://github.com/tsherif/webgl2examples/blob/master/deferred.html)
-
-### Android
-
+ - [WebGL Deferred Rendering](https://github.com/tsherif/webgl2examples/blob/master/deferred.html)
+ - [Win32 Fullscreen](https://devblogs.microsoft.com/oldnewthing/20100412-00/?p=14353)
+ - [X11 Hide Cursor](https://stackoverflow.com/a/664528)
+ - [Joystick library](https://github.com/jkuhlmann/gainput)
  - [Android Native](https://github.com/simonracz/opengl-android/blob/master/jni/main.cpp)
  - [Android Native 2](https://github.com/linroid/steps/blob/d308f22f78f9d60cf3386c6c63771c5ee48562b6/vulkan/android_sample/app/src/main/cpp/android_main.cpp)
  - [Android Gestures](https://github.com/terryky/android_gles_app/blob/cb44e86e86c8a92fe1cbc3a50cc4a34d3b3553cb/gl2teapot_touch/app/src/main/cpp/main.cpp)
 
-### Win32
-
- - [Win32 Fullscreen](https://devblogs.microsoft.com/oldnewthing/20100412-00/?p=14353)
-
-### Other
-
- - https://github.com/jkuhlmann/gainput
- - [X11 Hide Cursor](https://stackoverflow.com/a/664528)
-
 ## 🧠 Brainstorming:
 
-This is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications, with 2D/3D camera support and decoupled rendering. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
+Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
 
 ### 🕹🖱⌨️ Control Modes
 
