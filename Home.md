@@ -54,9 +54,7 @@
       </activity>
     </application>
   </manifest>''' > ./AndroidManifest.xml
-  mkdir -p ./lib/${{ matrix.platform.abi }}
-  cp ./target/${{ matrix.platform.target }}/release/deps/libvigier.so ./lib/${{ matrix.platform.abi }} && \
-  /usr/local/lib/android/sdk/build-tools/30.0.3/aapt package -M ./AndroidManifest.xml -I /usr/local/lib/android/sdk/platforms/android-30/android.jar -F ./target/${{ matrix.platform.target }}/release/vigier.apk && \
+  /usr/local/lib/android/sdk/build-tools/30.0.3/aapt package -M ./AndroidManifest.xml -I /usr/local/lib/android/sdk/platforms/android-30/android.jar -F ./target/${{ matrix.platform.target }}/release/vigier.apk
   /usr/local/lib/android/sdk/build-tools/30.0.3/aapt add ./target/${{ matrix.platform.target }}/release/vigier.apk ./lib/${{ matrix.platform.abi }}/libvigier.so
 ```
 
