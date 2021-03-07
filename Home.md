@@ -58,6 +58,37 @@
   /usr/local/lib/android/sdk/build-tools/30.0.3/aapt add ./target/${{ matrix.platform.target }}/release/vigier.apk ./lib/${{ matrix.platform.abi }}/libvigier.so
 ```
 
+```rust
+
+    //
+    // Rust Compilation
+    //
+
+    let cargo = env::var("CARGO").unwrap_or_else(|_| "cargo".into());
+
+    // Set Cargo Options
+    let mut args = vec![];
+    args.push("rustc".to_string());
+    args.push("--lib".to_string());
+    if mode == "release" {
+        args.push("--release".to_string());
+    }
+    args.push(format!("--target={}", target));
+    args.push("--".to_string());
+    args.push("--crate-type=cdylib".to_string());
+
+    // Add Cargo environment variables
+    let mut envs = std::collections::HashMap::new();
+    if target.contains("-linux-android") {
+        let target2 = &target.replace("-", "_").to_uppercase();
+        envs.insert(format!("CARGO_TARGET_{}_LINKER", target2), &ndk_linker);
+    }
+
+    // Run Cargo
+    Command::new(cargo.clone()).envs(envs).args(args).status()?;
+
+```
+
 ## 🧠 Brainstorming:
 
 Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
