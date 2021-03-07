@@ -44,22 +44,21 @@
 
 ### Android post-build
 
-```sh
-echo '''<?xml version="1.0" encoding="utf-8"?>
-echo '''<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.vigier">
-  <uses-sdk android:minSdkVersion="21" />
-  <application android:hasCode="false" android:debuggable="true">
-    <activity android:name="android.app.NativeActivity" android:configChanges="keyboardHidden">
-      <meta-data android:name="android.app.lib_name" android:value="libvigier" />
-    </activity>
-  </application>
-</manifest>''' > ./AndroidManifest.xml && \
-mkdir -p ./lib/${{ matrix.platform.abi }} && \
-cp ./target/${{ matrix.platform.target }}/release/deps/libvigier.so ./lib/${{ matrix.platform.abi }} && \
-/usr/local/lib/android/sdk/build-tools/30.0.3/aapt package -M ./AndroidManifest.xml -I /usr/local/lib/android/sdk/platforms/android-30/android.jar -F ./target/${{ matrix.platform.target }}/release/vigier.apk && \
-/usr/local/lib/android/sdk/build-tools/30.0.3/aapt add ./target/${{ matrix.platform.target }}/release/vigier.apk ./lib/${{ matrix.platform.abi }}/libvigier.so
-```
+```bash
+  echo '''<?xml version="1.0" encoding="utf-8"?>
+  <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.vigier">
+    <uses-sdk android:minSdkVersion="21" />
+    <application android:hasCode="false" android:debuggable="true">
+      <activity android:name="android.app.NativeActivity" android:configChanges="keyboardHidden">
+        <meta-data android:name="android.app.lib_name" android:value="libvigier" />
+      </activity>
+    </application>
+  </manifest>''' > ./AndroidManifest.xml
+  mkdir -p ./lib/${{ matrix.platform.abi }}
+  cp ./target/${{ matrix.platform.target }}/release/deps/libvigier.so ./lib/${{ matrix.platform.abi }} && \
+  /usr/local/lib/android/sdk/build-tools/30.0.3/aapt package -M ./AndroidManifest.xml -I /usr/local/lib/android/sdk/platforms/android-30/android.jar -F ./target/${{ matrix.platform.target }}/release/vigier.apk && \
+  /usr/local/lib/android/sdk/build-tools/30.0.3/aapt add ./target/${{ matrix.platform.target }}/release/vigier.apk ./lib/${{ matrix.platform.abi }}/libvigier.so
+```
 
 ## 🧠 Brainstorming:
 
