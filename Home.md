@@ -42,6 +42,25 @@
  - [Android Native 2](https://github.com/linroid/steps/blob/d308f22f78f9d60cf3386c6c63771c5ee48562b6/vulkan/android_sample/app/src/main/cpp/android_main.cpp)
  - [Android Gestures](https://github.com/terryky/android_gles_app/blob/cb44e86e86c8a92fe1cbc3a50cc4a34d3b3553cb/gl2teapot_touch/app/src/main/cpp/main.cpp)
 
+### Android post-build
+
+```sh
+echo '''<?xml version="1.0" encoding="utf-8"?>
+echo '''<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.vigier">
+  <uses-sdk android:minSdkVersion="21" />
+  <application android:hasCode="false" android:debuggable="true">
+    <activity android:name="android.app.NativeActivity" android:configChanges="keyboardHidden">
+      <meta-data android:name="android.app.lib_name" android:value="libvigier" />
+    </activity>
+  </application>
+</manifest>''' > ./AndroidManifest.xml && \
+mkdir -p ./lib/${{ matrix.platform.abi }} && \
+cp ./target/${{ matrix.platform.target }}/release/deps/libvigier.so ./lib/${{ matrix.platform.abi }} && \
+/usr/local/lib/android/sdk/build-tools/30.0.3/aapt package -M ./AndroidManifest.xml -I /usr/local/lib/android/sdk/platforms/android-30/android.jar -F ./target/${{ matrix.platform.target }}/release/vigier.apk && \
+/usr/local/lib/android/sdk/build-tools/30.0.3/aapt add ./target/${{ matrix.platform.target }}/release/vigier.apk ./lib/${{ matrix.platform.abi }}/libvigier.so
+```
+
 ## 🧠 Brainstorming:
 
 Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
