@@ -12,6 +12,7 @@
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
+| Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
