@@ -13,6 +13,7 @@
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
@@ -31,7 +32,6 @@
 | Mesh Loader   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
