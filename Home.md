@@ -114,14 +114,16 @@ The engine handles camera and raycast-based click detection by itself, so the mo
    - 🕹 ???
    - 👾 This is useful for 3D Adventure games.
 
-### 🎥 Camera modes
+### 🎥 Camera View and Projection
 
-Camera movement is fully handled by the engine.
+Camera view and projection matrixes are fully handled by the engine.
 
  - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
  - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors or objects. It is possible to set the camera to follow multiple objects.
 
-It is possible to override the function used to calculate camera position in both modes.
+At first we'll only support 3D, so there won't be isometric or orthographic projections for the moment.
+
+It is possible, however, to override the function used to calculate camera position in both modes. This is how you can get a side-scroller, for example.
 
 [Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
 
