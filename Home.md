@@ -13,15 +13,15 @@
 | 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
-| Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Events        |     |     |     |     |     |         |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
