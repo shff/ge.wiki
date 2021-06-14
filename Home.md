@@ -44,7 +44,7 @@ Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library tha
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
-|   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joystick and Keyboard           | 👾                                   |
+|   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joystick and Keyboard           | 👾 Uses                              |
 | - | ----- | ------------------------------------- | -------------------------------------- | ------------------------------------ |
 | 0 | Click | Visible and free. Can click entities  | Cycle trough clickable objects         | Useful for mouse/touch centric games |
 | 1 | Move  | Moves the camera. Can click screen    | Moves the camera. Can click the screen | Useful for 1st-person games          |
@@ -52,14 +52,15 @@ The engine handles camera and raycast-based click detection by itself, so the mo
 
 ### 🎥 Camera View and Projection
 
-Camera view and projection matrixes are fully handled by the engine.
+Camera view and projection matrixes are fully handled by the engine. There are three main modes:
 
- - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
- - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors or objects. It is possible to set the camera to follow multiple objects.
+|   | Mode   | 🖱🕹⌨️ Control                                       | 👾 Uses                          |
+| - | ------ | ----------------------------------------------------- | -------------------------------- |
+| 0 | Player | The player must control the camera with mouse or keys | Useful for first-person games    |
+| 1 | Follow | Follows one or more entities                          | Third-person games and cutscenes |
+| 2 | Custom | Uses a function to determine the camera position      | Side scrollers                   |
 
 At first we'll only support 3D, so there won't be isometric or orthographic projections for the moment.
-
-It is possible, however, to override the function used to calculate camera position in both modes. This is how you can get a side-scroller, for example.
 
 [Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
 
