@@ -44,25 +44,11 @@ Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library tha
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
-|   | Mode  | 🖱 Mouse                                              |
-| - | ----- | ------------------------------------------------------|
-| 0 | Click | Visible and free. Clicking sends message to entities  |
-| 1 | Move  | Moves the camera. Clicking sends empty click message  |
-| 2 | Drag  | Just like mode 0, but you can move screen by dragging |
-
- - `0. click`
-   - 🖱 Cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects.
-   - 🕹 Joystick/keyboard will cycle trough the target objects.
-   - 👾 This is useful for mouse/touch centric games.
- - `1. move`
-   - 🖱 Cursor is invisible. Moving will cause the camera to move. Clicking will just return the coordinates of the center of the screen.
-   - 🕹 Joystick/keyboard controls the camera (third person) or the player (first person).
-   - 👾 This is useful for first-person games.
- - `2. drag`
-   - 🖱 Cursor acts as in `normal` mode and can click objects, but if you drag the mouse, it will disappear and camera/player will move like in the `1. move` mode.
-   - 🕹 ???
-   - 👾 This is useful for 3D Adventure games.
-   - 🕸 This mode should be avoided in Web mode, since there is no good API for temporarily stealing mouse focus in Safari (the user must confirm on every click).
+|   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joystick and Keyboard           | 👾                                   |
+| - | ----- | ------------------------------------- | -------------------------------------- | ------------------------------------ |
+| 0 | Click | Visible and free. Can click entities  | Cycle trough clickable objects         | Useful for mouse/touch centric games |
+| 1 | Move  | Moves the camera. Can click screen    | Moves the camera. Can click the screen | Useful for 1st-person games          |
+| 2 | Drag  | Just like mode 0. Drag to move camera | ???                                    | Useful for adventure games           |
 
 ### 🎥 Camera View and Projection
 
