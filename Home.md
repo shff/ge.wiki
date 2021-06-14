@@ -23,12 +23,14 @@
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
 | Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| APIs          |     |     |     |     |     |         |
+| Events API    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Nice to haves |     |     |     |     |     |         |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
