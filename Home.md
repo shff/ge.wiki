@@ -2,18 +2,27 @@
 
 |               | Mac | iOS | Win | X11 | JS  | Android |
 | ------------- | --- | --- | --- | --- | --- | ------- |
-| Low Level     |     |     |     |     |     |         |
+| Project-Level |     |     |     |     |     |         |
 | Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Windowing     |     |     |     |     |     |         |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Fullscreen    | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
+| Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Events        |     |     |     |     |     |         |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
@@ -21,17 +30,11 @@
 | Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
-| Data Loading  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Nice to haves |     |     |     |     |     |         |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| High Level    |     |     |     |     |     |         |
-| Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Mesh Loader   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Textures Load | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Shaders Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## References:
 
