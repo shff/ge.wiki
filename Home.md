@@ -1,4 +1,4 @@
-## TODO
+## Feature Matrix
 
 |               | Mac | iOS | Win | X11 | JS  | Android |
 | ------------- | --- | --- | --- | --- | --- | ------- |
@@ -35,6 +35,75 @@
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+
+## 🧠 Brainstorming:
+
+Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
+
+### 🕹🖱⌨️ Control Modes
+
+The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
+
+ - `0. click`
+   - 🖱 Cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects.
+   - 🕹 Joystick/keyboard will cycle trough the target objects.
+   - 👾 This is useful for mouse/touch centric games.
+ - `1. move`
+   - 🖱 Cursor is invisible. Moving will cause the camera to move. Clicking will just return the coordinates of the center of the screen.
+   - 🕹 Joystick/keyboard controls the camera (third person) or the player (first person).
+   - 👾 This is useful for first-person games.
+ - `2. drag`
+   - 🖱 Cursor acts as in `normal` mode and can click objects, but if you drag the mouse, it will disappear and camera/player will move like in the `1. move` mode.
+   - 🕹 ???
+   - 👾 This is useful for 3D Adventure games.
+   - 🕸 This mode should be avoided in Web mode, since there is no good API for temporarily stealing mouse focus in Safari (the user must confirm on every click).
+
+### 🎥 Camera View and Projection
+
+Camera view and projection matrixes are fully handled by the engine.
+
+ - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
+ - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors or objects. It is possible to set the camera to follow multiple objects.
+
+At first we'll only support 3D, so there won't be isometric or orthographic projections for the moment.
+
+It is possible, however, to override the function used to calculate camera position in both modes. This is how you can get a side-scroller, for example.
+
+[Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
+
+### 🏞 Scenes and Entities
+
+A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
+
+ - `Mesh`: The entity contains a 3D mesh, textures and shaders.
+ - `Sprite`: The entity has a texture set.
+ - `Collider`: The entity can collide with others. (Can this be automatic?)
+ - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
+ - `Player`: This entity is controlled by the player.
+ - `Terrain`: A terrain.
+ - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
+
+### 💿 Storage
+
+Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
+
+When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
+
+Since storage is handled on per-platform basis, the per-platform Rendering and Audio subsystemm communicates directly with the per-platform Storage subsystem. The reason for that is that we don't want to make client code deal with this. If any manipulation, conversion or decompression is required, the subsystem will call non-platform specific code.
+
+## The Six Levels of Game Libraries/Engines
+
+1. **Bare Metal**: You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
+
+2. **Window Library**: The next step is having a library that abstracts window handling, 3D contexts, events and sometimes audio. Those libraries have full abstractions over Operating System commands, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library, all in a multi-platform, but still imperative interface. Examples: glfw, SDL, SFML, Allegro, Love2D.
+
+3. **Event-driven Libraries**: Same as above, but with inversion of control and event-driven. Instead of having programmers roll their own event loop, the library handles it and calls events on the app code. This is already narrowing the scope of those libraries, since it's only for applications that have an event loop. The API already becomes much smaller. It's doesn't look like a big step code-wise, but conceptually this is where we become less and less like a library. Examples: Sokol.
+
+4. **Abstract 3D Renderer**: Using an abstract 3D renderer instead of emitting 3D rendering by itself further simplifies the API, since those renderers have a smaller common interface. This means less flexibility, but a more uniform interface. But in the end it works: most of the customisation is done in shaders. Examples: BGFX, Sokol GFX.
+
+5. **Code-centric Engines**: Here we add higher-level abstractions and more conventions. We standardise Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where the lines begin to blur between Framework and Engine, and we start encoding more assumptions. New APIs are added, but the game programmer has to handle the wiring. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects are already higher level. You might also have an ECS system or something like that. Examples: engines like Cocos2D, Irrlicht, Panda and Ogre can be used like this.
+
+6. **High-level Engine**: Higher Level game-specific abstractions start to appear. Now we have either Retained Scene Objects (instantiated at initialisation, or on the fly) or even a Declarative Scene, so we don't have to loop over objects to issue render calls ourselves. We also don't have access to a global `Update` method, since each object is responsible for updating itself (Like in Unity's `MonoBehavior`), or is handled on a per-System basis (with ECS systems). A Declarative Scene Format opens the door for having a Scene Editor and makes it possible to have the engine preload all data on demand by itself. Examples: Unity3D, Unreal, Godot.
 
 ## References:
 
@@ -92,71 +161,3 @@
     Command::new(cargo.clone()).envs(envs).args(args).status()?;
 
 ```
-
-## 🧠 Brainstorming:
-
-Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
-
-### 🕹🖱⌨️ Control Modes
-
-The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
-
- - `0. click`
-   - 🖱 Cursor is visible and free. Clicking or tapping will generate a `clicking` event on target objects.
-   - 🕹 Joystick/keyboard will cycle trough the target objects.
-   - 👾 This is useful for mouse/touch centric games.
- - `1. move`
-   - 🖱 Cursor is invisible. Moving will cause the camera to move. Clicking is possible but not tied to anything.
-   - 🕹 Joystick/keyboard controls the camera (third person) or the player (first person).
-   - 👾 This is useful for first-person games.
- - `2. drag`
-   - 🖱 Cursor acts as in `normal` mode, but when dragging it will disappear and camera/player will move like in `none` mode.
-   - 🕹 ???
-   - 👾 This is useful for 3D Adventure games.
-
-### 🎥 Camera View and Projection
-
-Camera view and projection matrixes are fully handled by the engine.
-
- - `0. player` - the player must control the camera with mouse or keys. Useful for first-person games.
- - `1. follow` - it can be set to follow an entity. Useful for third-person games and during cutscenes. For cutscenes you can either point it to actors or objects. It is possible to set the camera to follow multiple objects.
-
-At first we'll only support 3D, so there won't be isometric or orthographic projections for the moment.
-
-It is possible, however, to override the function used to calculate camera position in both modes. This is how you can get a side-scroller, for example.
-
-[Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
-
-### 🏞 Scenes and Entities
-
-A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
-
- - `Mesh`: The entity contains a 3D mesh, textures and shaders.
- - `Sprite`: The entity has a texture set.
- - `Collider`: The entity can collide with others. (Can this be automatic?)
- - `Rigid Body`: The entity can collide with others but is not affected by gravity. (Can this be automatic?)
- - `Player`: This entity is controlled by the player.
- - `Terrain`: A terrain.
- - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
-
-### 💿 Storage
-
-Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
-
-When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
-
-Since storage is handled on per-platform basis, the per-platform Rendering and Audio subsystemm communicates directly with the per-platform Storage subsystem. The reason for that is that we don't want to make client code deal with this. If any manipulation, conversion or decompression is required, the subsystem will call non-platform specific code.
-
-## The Six Levels of Game Libraries/Engines
-
-1. **Bare Metal**: You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
-
-2. **Window Library**: The next step is having a library that abstracts window handling, 3D contexts, events and sometimes audio. Those libraries have full abstractions over Operating System commands, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library, all in a multi-platform, but still imperative interface. Examples: glfw, SDL, SFML, Allegro, Love2D.
-
-3. **Event-driven Libraries**: Same as above, but with inversion of control and event-driven. Instead of having programmers roll their own event loop, the library handles it and calls events on the app code. This is already narrowing the scope of those libraries, since it's only for applications that have an event loop. The API already becomes much smaller. It's doesn't look like a big step code-wise, but conceptually this is where we become less and less like a library. Examples: Sokol.
-
-4. **Abstract 3D Renderer**: Using an abstract 3D renderer instead of emitting 3D rendering by itself further simplifies the API, since those renderers have a smaller common interface. This means less flexibility, but a more uniform interface. But in the end it works: most of the customisation is done in shaders. Examples: BGFX, Sokol GFX.
-
-5. **Code-centric Engines**: Here we add higher-level abstractions and more conventions. We standardise Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where the lines begin to blur between Framework and Engine, and we start encoding more assumptions. New APIs are added, but the game programmer has to handle the wiring. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects are already higher level. You might also have an ECS system or something like that. Examples: engines like Cocos2D, Irrlicht, Panda and Ogre can be used like this.
-
-6. **High-level Engine**: Higher Level game-specific abstractions start to appear. Now we have either Retained Scene Objects (instantiated at initialisation, or on the fly) or even a Declarative Scene, so we don't have to loop over objects to issue render calls ourselves. We also don't have access to a global `Update` method, since each object is responsible for updating itself (Like in Unity's `MonoBehavior`), or is handled on a per-System basis (with ECS systems). A Declarative Scene Format opens the door for having a Scene Editor and makes it possible to have the engine preload all data on demand by itself. Examples: Unity3D, Unreal, Godot.
