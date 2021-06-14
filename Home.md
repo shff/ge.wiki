@@ -21,17 +21,21 @@
 | 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
-| Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Loaders       |     |     |     |     |     |         |
+| Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | APIs          |     |     |     |     |     |         |
 | Events API    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Advanced      |     |     |     |     |     |         |
+| Raycast Click | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Raycast Click | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Nice to haves |     |     |     |     |     |         |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
