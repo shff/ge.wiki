@@ -10,6 +10,14 @@
 | Fullscreen    | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Events        |     |     |     |     |     |         |
+| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Drag Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
+| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
@@ -22,14 +30,6 @@
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Events        |     |     |     |     |     |         |
-| Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Mouse Drag    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Drag Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
-| Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Nice to haves |     |     |     |     |     |         |
 | Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
