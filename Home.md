@@ -52,9 +52,9 @@ The engine handles camera and raycast-based click detection by itself, so the mo
 
 |   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joystick and Keyboard           | 👾 Uses                              |
 | - | ----- | ------------------------------------- | -------------------------------------- | ------------------------------------ |
-| 0 | Click | Visible and free. Can click entities  | Cycle trough clickable objects         | Useful for mouse/touch centric games |
-| 1 | Move  | Moves the camera. Can click screen    | Moves the camera. Can click the screen | Useful for 1st-person games          |
-| 2 | Drag  | Just like mode 0. Drag to move camera | ???                                    | Useful for adventure games           |
+| 0 | Click | Visible and free. Can click entities  | -                                      | Useful for mouse/touch centric games |
+| 1 | Move  | Moves the camera. Can click screen    | -                                      | Useful for 1st-person games          |
+| 2 | Drag  | Just like mode 0. Drag to move camera | -                                      | Useful for adventure games           |
 
 ### 🎥 Camera View and Projection
 
