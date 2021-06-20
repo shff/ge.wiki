@@ -7,8 +7,8 @@
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
 | Windowing     |     |     |     |     |     |         |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| Fullscreen    | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
-| Prevent Sleep | ✅  | ⛔️  | ✅ | ✅  | ⛔️  | ⛔️      |
+| Fullscreen    | ✅  | ✅  | ✅ | ✅  | ⛔️  | ✅      |
+| Prevent Sleep | ✅  | ✅  | ✅ | ✅  | ⛔️  | ⛔️      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Events        |     |     |     |     |     |         |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
