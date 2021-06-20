@@ -20,7 +20,8 @@
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
-| G-Buffer      | ✅  | ✅  | 👨🏻‍💻 | 👨🏻‍💻  | 👨🏻‍💻  | 👨🏻‍💻      |
+| G-Buffer      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
+| G-Buff Shader | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
