@@ -8,7 +8,7 @@
 | Windowing     |     |     |     |     |     |         |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Fullscreen    | ✅  | ✅  | ✅ | ✅  | ⛔️  | ✅      |
-| Prevent Sleep | ✅  | ✅  | ✅ | ✅  | ⛔️  | ⛔️      |
+| Prevent Sleep | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
 | Timer         | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Events        |     |     |     |     |     |         |
 | Click/Touch   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
