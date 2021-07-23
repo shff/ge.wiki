@@ -16,6 +16,7 @@
 | Cursor Hide   | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Drag Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
+| Lock on Center| ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | 3D            |     |     |     |     |     |         |
