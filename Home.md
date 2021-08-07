@@ -17,7 +17,7 @@
 | Drag Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Full Lock     | ✅  | ⛔️  | ✅ | ✅  | ✅  | ⛔️      |
 | Lock on Center| ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
-| Keyboard      | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
+| Keyboard      | ✅  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Joystick      | ⏱  | ⛔️  | ✅ | ⏱  | ⛔️  | ⛔️      |
 | 3D            |     |     |     |     |     |         |
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
