@@ -52,11 +52,11 @@ Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library tha
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
-|   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joystick and Keyboard           | 👾 Uses                              |
-| - | ----- | ------------------------------------- | -------------------------------------- | ------------------------------------ |
-| 0 | Click | Visible and free. Can click entities  | -                                      | Useful for mouse/touch centric games |
-| 1 | Move  | Moves the camera. Can click screen    | -                                      | Useful for 1st-person games          |
-| 2 | Drag  | Just like mode 0. Drag to move camera | -                                      | Useful for adventure games           |
+|   | Mode  | 🖱 Mouse                              | 🕹 ⌨️ Joy/Key                         | 👾 Uses             |
+| - | ----- | ------------------------------------- | -------------------------------------- | ------------------- |
+| 0 | Click | Normal. Can click entities            | -                                      | Mouse/touch centric |
+| 1 | Move  | Moves the camera. Can click screen    | -                                      | FPS                 |
+| 2 | Drag  | Just like mode 0 + drag to move       | -                                      | Adventure Games     |
 
 ### 🎥 Camera View and Projection
 
