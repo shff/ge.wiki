@@ -94,7 +94,7 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
 
 [Usage of Handles](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
 
-## The Six Levels of Game Libraries/Engines
+## The Seven Levels of Game Libraries/Engines
 
 1. **Bare Metal**: You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
 
