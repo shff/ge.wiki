@@ -94,21 +94,53 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
 
 [Usage of Handles](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
 
+---
+
 ## The Seven Levels of Game Libraries/Engines
 
-1. **Bare Metal**: You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
+### 1. Bare Metal
 
-2. **Window Library**: The next step is having a library that abstracts window handling, 3D contexts, events and sometimes audio. Those libraries have full abstractions over Operating System commands, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library, all in a multi-platform, but still imperative interface. Examples: glfw, SDL, SFML, Allegro.
+You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
 
-3. **Event-driven Libraries**: Same as above, but with inversion of control and event-driven. Instead of having programmers roll their own event loop the library handles it (ideally doing something like [DeWitter's Game Loop](https://dewitters.com/dewitters-gameloop/)!) and calls events on the app code. This is already narrowing the scope of those libraries, since it's only for applications that have an event loop. The API already becomes much smaller. It's doesn't look like a big step code-wise, but conceptually this is where we become less and less like a library and more like a framework/engine. Examples: Sokol.
+### 2. Window Library
 
-4. **Abstract 3D Renderer**: Using an abstract 3D renderer instead of calling 3D library commands directly further simplifies the API of the engine, since abstract renderings tend to have a smaller common interface. It is also a good idea to have the renderer be completely decoupled, by having a [Rendering Queue](http://realtimecollisiondetection.net/blog/?p=86) instead of calling the renderer directly. Not only this is a better architecture, having a render queue allows various optimisations, material reuse and translucency, among other things. This means less flexibility, but a more uniform interface. But in the end it works fine: most of the customisation is done by the shaders and by using passes. Notice, that up to here, engines don't include entities/components. Examples: Type 2 Libraries + BGFX or Sokol GFX.
+The next step is having a library that abstracts window handling, creation of 3D contexts, events and sometimes audio. Those libraries have full abstractions over Operating System APIs, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library using a procedural interface. The library merely replaces the operating system.
 
-5. **Entities and Components**: This is where the lines begins to blur and libraries/frameworks start behaving like full-fledged engines. In the previous examples, we had a single "Load" event per game, a a single "Update" or "Draw" event per frame. Here, however, you have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. *Entity* code can be split using composition using *Components*. And *Component* code can be moved to *Systems* in the case of ECS. Examples: Type 4 Libraries + ECS Framework.
+Examples: glfw, SDL, SFML, Allegro.
 
-6. **Code-centric Engines**: Here we add higher-level abstractions and more conventions. We standardise Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library, and we start encoding more assumptions. New APIs are added, but the game programmer has to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects are already higher level. You might also have an EC/ECS system or something like that. Examples: Bevy. Cocos2D, Irrlicht, Panda, Ogre.
+### 3. Event-driven Libraries
 
-7. **High-level Engine**: Higher Level game-specific abstractions start to appear. Now we have either Scene Serialisation, or a DSL for constructing scenes. We no longer have to loop over objects to issue render calls ourselves. We also probably don't have access to a global `Update` method, since each object is responsible for updating itself (Like in Unity's `MonoBehavior`), or is handled on a per-System basis (with ECS systems). A Declarative Scene Format opens the door for having a Scene Editor and makes it possible to have the engine preload all data on demand by itself. Examples: Unity3D, Unreal, Godot.
+The OS is still abstracted by the library, but using an event-driven interface with inversion of control. Instead of having programmers roll their own event loop, the library handles the loop by itself. The game code only expects events. This is already narrowing the scope of those libraries, since it's only for applications that have an event loop. The API already becomes much smaller. It's doesn't look like a big step code-wise, but conceptually this is where we become less and less like a library and more like a framework/engine.
+
+For implementing game loops, the popular suggestion is the famous [DeWitter's Game Loop](https://dewitters.com/dewitters-gameloop/) article.
+
+Examples: Sokol, Love2D (partially).
+
+### 4. Abstract (and decoupled) 3D Renderer
+
+In the previous example, the responsibility for calling a rendering library still fell into the user's hand. But using an abstract 3D renderer instead of calling the 3D library directly drastically simplifies the API of the engine. The reason for that is that abstract renderings tend to have a smaller common interface. This means less flexibility, but a more uniform interface. But in the end it works fine: most of the customisation is done by the shaders and by using passes.
+
+It is also a good idea to have the renderer be completely decoupled, by having a [Rendering Queue](http://realtimecollisiondetection.net/blog/?p=86) instead of having the game code call the renderer directly. Not only this is a better architecture, because of the separation, but having a render queue allows various optimisations and techniques: material reuse, translucency, automating the shadow pass, independent profiling of the render calls, among other things.
+
+Examples: Type 2 Libraries + BGFX or Sokol GFX.
+
+### 5. Entities and Components
+
+This is where the lines begins to blur and libraries/frameworks start behaving like full-fledged engines. In the previous examples, we had a single "Load" event per game, a a single "Update" or "Draw" event per frame. Here, however, you have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. *Entity* code can be split using composition using *Components*. And *Component* code can be moved to *Systems* in the case of ECS.
+
+Examples: Type 4 Libraries + ECS Framework.
+
+### 6. Code-centric Engines
+
+Here we add higher-level abstractions and more conventions. We standardise Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library, and we start encoding more assumptions. New APIs are added, but the game programmer has to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects are already higher level. You might also have an EC/ECS system or something like that.
+
+Examples: Bevy. Cocos2D, Irrlicht, Panda, Ogre.
+
+### 7. High-level Engine
+
+Higher Level game-specific abstractions start to appear. Now we have either Scene Serialisation, or a DSL for constructing scenes. We no longer have to loop over objects to issue render calls ourselves. We also probably don't have access to a global `Update` method, since each object is responsible for updating itself (Like in Unity's `MonoBehavior`), or is handled on a per-System basis (with ECS systems). A Declarative Scene Format opens the door for having a Scene Editor and makes it possible to have the engine preload all data on demand by itself.
+
+Examples: Unity3D, Unreal, Godot.
 
 ## References:
 
