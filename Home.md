@@ -23,26 +23,22 @@
 | 3D Context    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buffer      | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | G-Buff Shader | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Basic Render  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Basic Shader  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Advanced      |     |     |     |     |     |         |
+| Object Click  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Object Click  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Sound         |     |     |     |     |     |         |
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Loaders       |     |     |     |     |     |         |
-| Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | APIs          |     |     |     |     |     |         |
 | Events API    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Advanced      |     |     |     |     |     |         |
-| Raycast Click | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Raycast Click | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Nice to haves |     |     |     |     |     |         |
-| Error Handling| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Logging       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| FPS Counter   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Profiling     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 
 ## 🧠 Brainstorming:
 
