@@ -27,6 +27,10 @@
 | Basic Shader  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| 3D Advanced   |     |     |     |     |     |         |
+| OcclusionQuery| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Shadows       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Reflection    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Advanced      |     |     |     |     |     |         |
 | Object Click  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Object Click  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
@@ -42,9 +46,13 @@
 
 ## 🧠 Brainstorming:
 
-Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and having an extremely small API.
+Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and similar interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and extremely minimal API.
 
 ### 🕹🖱⌨️ Control Modes
+
+> TODO: Handle raycast click detection.
+>
+> TODO: Define Joystick and Keyboard API. So far one of the examples has a "keys pressed" structure, but we need something higher level to match the mouse part.
 
 The engine handles camera and raycast-based click detection by itself, so the mouse coordinates are not exposed. The engine just dispatches an event telling which `Entity` was clicked. Clickable `Entities` must have a `Clickable` component. The two last options will also make the camera move.
 
@@ -56,6 +64,10 @@ The engine handles camera and raycast-based click detection by itself, so the mo
 
 ### 🎥 Camera View and Projection
 
+> TODO: Define how the API will be programmed.
+>
+> TODO: Define how we'll handle isometric and orthographic modes. At first we'll only support 3D, so those will be done later.
+
 Camera view and projection matrixes are fully handled by the engine. There are three main modes:
 
 |   | Mode   | 🖱🕹⌨️ Control                                       | 👾 Uses                          |
@@ -64,11 +76,13 @@ Camera view and projection matrixes are fully handled by the engine. There are t
 | 1 | Follow | Follows one or more entities                          | Third-person games and cutscenes |
 | 2 | Custom | Uses a function to determine the camera position      | Side scrollers                   |
 
-At first we'll only support 3D, so there won't be isometric or orthographic projections for the moment.
-
 [Reference 1](https://www.youtube.com/watch?v=pdvCO97jOQk)
 
 ### 🏞 Scenes and Entities
+
+> TODO: Scene format definition, and of course the code to load scenes.
+>
+> TODO: Define the ECS API, especially the dynamic part. Also define how custom systems/components are programmed and system intercommunication/messaging.
 
 A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An `Entity` is an object that exists in a 2D/3D space. An `Entity` will have multiple `Components`. Some examples of components:
 
@@ -82,11 +96,13 @@ A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An 
 
 ### 💿 Storage
 
+> TODO: It should be possible to define custom loaders.
+
 Storage is decoupled from the game logic. Resource IDs are referenced in a `Scene`, and the engine is responsible for loading and unloading on demand. Resources include models, textures, shaders, music, dialog and sound effects. Loading a new scene triggers the loading mode.
 
 When a full `Scene` requires more memory than available, it should be possible to have `Areas` that trigger loading and unloading dynamically, by proximity. Other than having its own set of models, textures and shaders, `Areas` can also have its own soundtrack, and its own set of effects and dialog.
 
-Since storage is handled on per-platform basis, the per-platform Rendering and Audio subsystemm communicates directly with the per-platform Storage subsystem. The reason for that is that we don't want to make client code deal with this. If any manipulation, conversion or decompression is required, the subsystem will call non-platform specific code.
+Since storage is handled on per-platform basis, the per-platform Rendering and Audio subsystemm communicates directly with the per-platform Storage subsystem. The reason for that is that we don't want to make the client code deal with this. If any manipulation, conversion or decompression is required, the subsystem will call non-platform specific code.
 
 [Usage of Handles](https://floooh.github.io/2018/06/17/handles-vs-pointers.html)
 
