@@ -116,15 +116,15 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
 
 ---
 
-## The Seven Levels of Game Libraries/Engines
+## The Eight Levels of Game Libraries/Engines
 
 ### 1. Bare Metal
 
-You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games. There were no abstractions because there was no need for multiple platform support. Having the game in another platform requires porting.
+You code directly against Win32, Cocoa, X11 or any other API platform. This is how a lot of games were made in the 90s, especially console games, although most of them had internal abstractions. There were no ready-made abstractions because there was often no need for multiple platform support. Having the game in another platform required porting.
 
 ### 2. Window Library
 
-The next step is having a library that abstracts window handling, creation of 3D contexts, events and sometimes audio. Those libraries have full abstractions over Operating System APIs, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library using a procedural interface. The library merely replaces the operating system.
+The next step is having a library that abstracts window handling for computers, creation of 3D contexts, system event handling and sometimes also audio. Those libraries have full abstractions over Operating System APIs, but apps are still programmed in the same way as before: users are still expected to create and destroy windows, handle the event loop and instantiate their 3D rendering library using a procedural interface. The library merely replaces the operating system.
 
 Examples: glfw, SDL, SFML, Allegro.
 
@@ -144,21 +144,21 @@ It is also a good idea to have the renderer be completely decoupled, by having a
 
 Examples: Type 2 Libraries + BGFX or Sokol GFX.
 
-### 5. Entities and Components
+### 5. Code-centric Engines
 
-This is where the lines begins to blur and libraries/frameworks start behaving like full-fledged engines. In the previous examples, we had a single "Load" event per game, a a single "Update" or "Draw" event per frame. Here, however, you have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. *Entity* code can be split using composition using *Components*. And *Component* code can be moved to *Systems* in the case of ECS.
-
-Examples: Bevy, Type 4 Libraries + ECS Framework.
-
-### 6. Code-centric Engines
-
-Here we add higher-level abstractions and more conventions. We standardise Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library, and we start encoding more assumptions. New APIs are added, but the game programmer has to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, in case they don't have an ECS system or something similar, but the Scene Objects are already higher level. You might also have an EC/ECS architecture or something like that.
+Here we add higher-level abstractions and more conventions. We standardise things like Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library. We start encoding more assumptions. New APIs are added, but the game programmer still to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects themselves are already higher level and easy to iterate.
 
 Examples: Cocos2D, Irrlicht, Panda, Ogre.
 
+### 6. Entities and Components
+
+In the previous examples, we had perhaps a single "Load" event per game, a a single "Update" or "Draw" event per frame. Here, however, we have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. Entities can be self-contained, often being a class that knows how to self-update and self-render based on parameters. However their code can also be split via composition, by using *Components*, which are dynamically attached to entities to provide functionality. Components can have both data and code together, so they are self contained. For cases where you need to apply code to multiple components, ECS introduces *Systems*, which decouple the code from the data. One system can affect more than one kind of component.
+
+Examples: Bevy, Type 4 Libraries + ECS Framework.
+
 ### 7. Data-Centric Engine
 
-As soon as higher level abstractions start to appear in the rendering phase, we'll notice that we'll do a lot of repeated work just to have a run-off-the-mill application. Models can be loaded, but they still have to be placed and made interactive by code. Also, a lot of art-centric stuff has to go trough programmers. The immediate solution for that is having Serialisation of Scenes or Entities/Components. This works quite well, and decouples the work of developers and artists. Defining a custom format is often required (especially if serialising ECS entities), but there are formats available for defining scenes.
+As soon as higher level abstractions start to appear in the rendering phase, we'll notice that we'll do a lot of repeated work just to have a run-off-the-mill scene. Models can be loaded, but they still have to be placed and made interactive by code. Also, a lot of art-centric stuff has to go trough programmers. If ECS is being used, there's still the need to setup complex entities with multiple components. The obvious solution for that is having Serialisation of Scenes or Entities/Components. This works quite well, and decouples the work of developers and artists. Defining a custom format is often required (especially if serialising ECS entities), but there are formats available for defining scenes.
 
 Examples: any of the above (with Scene serialisation)
 
