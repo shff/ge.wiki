@@ -94,6 +94,14 @@ A `Scene` is a collection of multiple `Entities`. The scene can be 2D or 3D. An 
  - `Terrain`: A terrain.
  - `Clickable`: The player can trigger an event in this entity with a mouse click or touch.
 
+### Rendering Passes
+
+ - Shadow Pass
+ - Reflection Pass
+ - Rendering Pass
+ - Occlusion Query Pass
+ - Final Pass
+
 ### 💿 Storage
 
 > TODO: It should be possible to define custom loaders.
