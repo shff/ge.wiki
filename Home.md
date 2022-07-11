@@ -138,21 +138,23 @@ Examples: Sokol, Love2D (partially).
 
 ### 4. Abstract (and decoupled) 3D Renderer
 
-In the previous example, the responsibility for calling a rendering library still fell into the user's hand. But using an abstract 3D renderer instead of calling the 3D library directly often simplifies the API of the engine, since abstract renderers tend to have a smaller common interface. This means less flexibility, but a more uniform interface. But in the end it works fine: most of the customisation is done by the shaders and by using multiple passes.
+In the previous example, the responsibility for calling the specific 3D API still falls into the user's hand. This means there's no multi-platform support, and somewhat repeated code. An abstract 3D renderer provides an alternative API that is not only simpler than calling APIs directly, but also often encompasses multiple 3D APIs. The side effect of needing a common interface to abstract over multiple standards means less flexibility, but a simpler, more uniform API. In the end it works fine: most of the customisation today is done using shaders or by using multiple passes.
 
 It is also a good idea to have the renderer be completely decoupled, by having a [Rendering Queue](http://realtimecollisiondetection.net/blog/?p=86) instead of having the game code call the renderer directly. Not only this is a better architecture, because of the separation, but having a render queue allows various optimisations and techniques: material reuse, translucency, automating the shadow pass, independent profiling of the render calls, among other things.
 
-Examples: Type 2 Libraries + BGFX or Sokol GFX.
+Examples: Type 2 Libraries + BGFX/Sokol GFX/Irrlicht.
 
 ### 5. Code-centric Engines
 
-Here we add higher-level abstractions and more conventions. We standardise things like Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, a Clean/Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library. We start encoding more assumptions. New APIs are added, but the game programmer still to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects themselves are already higher level and easy to iterate.
+Here we add higher-level abstractions and more conventions. We standardise things like Window Sizes, Timers, Mouse/Touch/Keyboard/Joystick control, the Render loop, Audio Playback, Storage, Collision, Math, Physics and sometimes even AI and Network. This is where we no longer call something a library. We start encoding more assumptions into the code and API. Some things become easier, others become harder. New APIs are added, but the game programmer still has to handle the wire-up of the scene. The user might still have global `Update` and `Render` events in which they're expect to iterate over Scene Objects, but the Scene Objects themselves are already higher level and easy to iterate.
 
 Examples: Cocos2D, Irrlicht, Panda, Ogre.
 
 ### 6. Entities and Components
 
-In the previous examples, we had perhaps a single "Load" event per game, a a single "Update" or "Draw" event per frame. Here, however, we have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. Entities can be self-contained, often being a class that knows how to self-update and self-render based on parameters. However their code can also be split via composition, by using *Components*, which are dynamically attached to entities to provide functionality. Components can have both data and code together, so they are self contained. For cases where you need to apply code to multiple components, ECS introduces *Systems*, which decouple the code from the data. One system can affect more than one kind of component.
+In the previous examples, we perhaps owned event loop ourselves. Or maybe had a single "Load" event on load, and a single "Update" or "Draw" event per frame. Here, however, we have the concept of Entities, and each one is responsible for loading, updating and even drawing itself. Entities can be self-contained, often being a class that knows how to self-update and self-render based on parameters. However their code can also be split via composition, by using *Components*, which are dynamically attached to entities to provide functionality. Components can have both data and code together, so they are self contained. For cases where you need to apply code to multiple components, ECS introduces *Systems*, which decouple the code from the data. One system can affect more than one kind of component.
+
+Depending on the engine you'll probably have Systems for rendering, positioning, physics, parenting, etc, rather than having to implementing them from scratch.
 
 Examples: Bevy, Type 4 Libraries + ECS Framework.
 
@@ -164,7 +166,9 @@ Examples: any of the above (with Scene serialisation)
 
 ### 8. High-level Engine
 
-We no longer have to create objects by hand or loop over objects to issue render calls ourselves. We also probably don't have access to a global `Update` method, since each object is responsible for updating itself (Like in Unity's `MonoBehavior`), or is handled on a per-System basis (with ECS systems). The Declarative Scene Format from before also opens the door for having a Scene Editor.
+We no longer have to create objects by hand or loop over objects to issue render calls ourselves.
+
+The Declarative Scene Format from before also opens the door for having a Scene Editor.
 
 Examples: Unity3D, Unreal, Godot.
 
