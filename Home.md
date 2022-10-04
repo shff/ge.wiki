@@ -116,6 +116,24 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
 
 ---
 
+## Avoiding common pitfalls in a Game Engine
+
+ - Avoid "premature abstraction" of the OS and 3D API calls. Video games only need a subset of APIs from each operating system and 3D renderer, and the semantics of this subset differ from one operating system or 3D API to another. So, rather than creating an abstract window, an abstract audio system, an abstract input system and and abstract 3D renderer, create instead a single "abstracted low level" layer that handles the everything. This low level can use SDL/GLFW or other API if need be, but this API has to be kept out of the rest of the system at all costs. Keep the interface to this layer as small and nimble as possible.
+
+    Don't expose details unnecessarily. If filesystem, PNG decoding and 3D are system specific, just load the file, convert and pass it to the 3D API in a single method call. A simple API will ensure that porting to new operating systems is easier, it will give you easier debugging points, and will allow you to put more specific assumptions on each layer, such as using different file formats depending on the operating system.
+
+    ```
+    // Bad
+    var bytes = LowLevelLayer.load("texture.png");
+    var bitmap = LowLevelLayer.decodePNG(bytes);
+    var textureID = LowLevelLayer.createTextureFromBytes(bitmap);
+
+    // Good
+    var textureID = LowLevelLayer.loadTexture("texture.png");
+    ```
+
+---
+
 ## The Eight Levels of Game Libraries/Engines
 
 ### 1. Bare Metal
