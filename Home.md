@@ -118,28 +118,13 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
 
 ## Avoiding common pitfalls in a Game Engine
 
- - Do all the communication with OS/3D APIs in a language preferred by the operating system. That is C or C++ for Windows or Linux, or Swift/ObjC for macOS/iOS. It is tempting to do it in another language with bindings, or even to build your own bindings, but even something that's close to C++ (like Rust) will bring some challenges relating to finding documentation and debugging.
+ - Do all the communication with OS/3D APIs in a language favoured by the operating system itself. This is currently C or C++ for Windows or Linux, or Swift/ObjC for macOS/iOS, for example, but is subject to change. It is tempting to do it in another language with bindings, or even to build your own bindings, but even something that's close to C++ (like Rust) will bring some challenges relating to finding documentation and debugging.
+
+   The reason for that is that languages with second-class support will have less documentation, tutorials and discussion around rare bugs. Also, languages with second-class APIs will have novel bugs that won't be present in the first-class API.
+
+   Keep in mind that "official" bindings are not necessarily first-class. Machine-generated bindings can force you to code using code that is "unsafe" and non-idiomatic in the target language, such as using `unsafe` in Rust, or raw C pointers.
 
  - Avoid "premature abstraction" of the OS and 3D API calls. Video games only need a subset of APIs from each operating system and 3D renderer, and the semantics of this subset differ from one operating system or 3D API to another. So, rather than creating an abstract window, an abstract audio system, an abstract input system and and abstract 3D renderer, create instead a single "abstracted low level" layer that initialises and handles everything. This low level can use SDL/GLFW or other API if need be, but those APIs also have to be kept out of the rest of the system. This separation gives you portability, testability and makes debugging easier.
-
- - Look into the articles "DeWitters Gameloop" and "Fix your Timestep" to know how to have predictable timing and physics. This is not difficult, but a lot of engines get this wrong and have to fix it later.
-
- - Even if you only use a single OS/3D API, have an "Low Level Layer" that's separated from the high-level part of the engine code and from the game code itself. Avoid at all costs calling OS/3D calls from anything but from this layer. This is not difficult to do, but will make your engine easier to port, make it easier to test/debug and easier to fix if something goes catastrophically wrong. And much less stuff will go wrong if you do a nice architecture. Handmade Hero works like this.
-
-   ```
-   // Bad
-   void Render()
-   {
-       glTextParameter(...);
-       glDrawQuads(...);
-   }
-
-   // Good
-   void Render()
-   {
-       LowLevelLayer.DrawObject(...);
-   }
-   ```
 
  - Have a minimal API between the low-level and the high-level layers. As minimal as possible. Have something like the low-level-layer calling an Update() method on the high-level part. Rather than forcing mouse/keyboard/timer queries hundreds of times per frame, pass those as arguments to Update(). Querying hardware adds up in some platforms, and can fuck up performance. Plus that's a source of bugs due to query-code being scattered across the game code.
 
@@ -160,6 +145,23 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
    }
    ```
 
+ - Even if you only use a single OS/3D API, have an "Low Level Layer" that's separated from the high-level part of the engine code and from the game code itself. Avoid at all costs calling OS/3D calls from anything but from this layer. This is not difficult to do, but will make your engine easier to port, make it easier to test/debug and easier to fix if something goes catastrophically wrong. And much less stuff will go wrong if you do a nice architecture. Handmade Hero works like this.
+
+   ```
+   // Bad
+   void Render()
+   {
+       glTextParameter(...);
+       glDrawQuads(...);
+   }
+
+   // Good
+   void Render()
+   {
+       LowLevelLayer.DrawObject(...);
+   }
+   ```
+
  - For communication in the other direction, avoid exposing too much of the workings of the operating system. For example: If filesystem, PNG decoding and 3D are system specific, you can load the file, convert and pass it to the 3D API in a single method call. A simple API will ensure that porting to new operating systems is easier, it will give you easier debugging points, and will allow you to put more specific assumptions on each layer, such as using different file formats depending on the operating system.
 
     ```csharp
@@ -177,6 +179,8 @@ Since storage is handled on per-platform basis, the per-platform Rendering and A
    Even if you want to have automatic resource deallocation, like via reference counting, you can keep handlers: just have a "smarter" handler class or similar system that you would otherwise use with pointers.
 
  - Resist at all costs the temptation of calling your "rendering methods" directly from your game code or entity code. Have instead a rendering queue where you store "render commands" that contain what's gonna be rendered on the frame. Doing this will help you sort things by transparency (required!), sort by target/shader/texture/bindings (you want a fast game, right?), sort by distance (not as mandatory). It will help implement crazy stuff in the future. It sounds counter-intuitive, but having a RenderQueue can make the API between gamecode/high-level/low-level layers simpler and your renderer is 100% decoupled. Search for the BGFX renderer for ideas on how to do it.
+
+ - Look into the articles "DeWitters Gameloop" and "Fix your Timestep" to know how to have predictable timing and physics. This is not difficult, but a lot of engines get this wrong and have to fix it later.
 
  - Have a queue for other similar stuff provided by the low-level layer too like: Audio Playback, Joystick Force Feedback, anything that can be decoupled.
 
