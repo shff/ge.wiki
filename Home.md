@@ -2,7 +2,7 @@
 
 VGE is a minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and other interactive applications. The aim is to provide functionality required by >80% of the apps while keeping a simplified codebase and extremely minimal API.
 
-The architecture uses inversion of control at all levels to keep the codebase and API simple. There is a runtime executable that is responsible for bridging all the communication between the application and the Operating System, 3D APIs and other subsystems. The runtime calls the application once per frame, with input and timing data, and expects to receive commands to load assets, render 2D/3D or play audio, all via queues. This decouples the application from the runtime and allows for a simplified API.
+The architecture uses inversion of control at all levels to keep the codebase and a very simple API. There are OS-specific runtime executables that are responsible for bridging all the communication between the application and the Operating System, 3D APIs and other subsystems. The runtime calls the application once per frame, with input and timing data, and expects to receive commands to load assets, render 2D/3D or play audio, all via queues. This decouples the application from the runtime and allows for a minimal API.
 
 ## Feature Matrix
 
