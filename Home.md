@@ -1,3 +1,9 @@
+# VGE
+
+VGE is a minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and other interactive applications. The aim is to provide functionality required by >80% of the apps while keeping a simplified codebase and extremely minimal API.
+
+The architecture uses inversion of control at all levels to keep the codebase and API simple. There is a runtime executable that is responsible for bridging all the communication between the application and the Operating System, 3D APIs and other subsystems. The runtime calls the application once per frame, with input and timing data, and expects to receive commands to load assets, render 2D/3D or play audio, all via queues. This decouples the application from the runtime and allows for a simplified API.
+
 ## Feature Matrix
 
 |               | Mac | iOS | Win | X11 | JS  | Android |
@@ -5,6 +11,8 @@
 | Project-Level |     |     |     |     |     |         |
 | Build + CI    | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | App Build     | ✅  | ✅  | ✅ | ✅  | ✅  | ⏱      |
+| Low Level     |     |     |     |     |     |         |
+| Hot Reload    | ⏱  | ⛔️  | ⏱ | ⏱  | ⏱  | ⛔️      |
 | Windowing     |     |     |     |     |     |         |
 | Window        | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Fullscreen    | ✅  | ✅  | ✅ | ✅  | ⛔️  | ✅      |
@@ -25,8 +33,13 @@
 | G-Buff Shader | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Basic Render  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Basic Shader  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Render Queue  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Loaders       |     |     |     |     |     |          |
+| Loading Queue | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Shader Load   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Mesh Load     | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Texture Load  | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | 3D Advanced   |     |     |     |     |     |         |
 | OcclusionQuery| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | Shadows       | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
@@ -38,15 +51,9 @@
 | Audio Basic   | ✅  | ✅  | ✅ | ✅  | ✅  | ✅      |
 | Audio Callback| ✅  | ✅  | ⏱ | ⏱  | ✅  | ⏱      |
 | Audio Mixing  | ✅  | ✅  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio Load    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
+| Audio Queue   | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
 | APIs          |     |     |     |     |     |         |
 | Events API    | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Draw Call API | ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-| Audio Play API| ⏱  | ⏱  | ⏱ | ⏱  | ⏱  | ⏱      |
-
-## 🧠 Brainstorming:
-
-Vigier (from VGE, "Video Game Engine") is an opinionated, minimalist library that provides windowing, 3D graphics, controls (mouse, touch, keyboard and joystick), audio and asset loading to games and similar interactive applications. The aim is to provide functionality required by >80% of the games while keeping a simplified codebase and extremely minimal API.
 
 ### 🕹🖱⌨️ Control Modes
 
